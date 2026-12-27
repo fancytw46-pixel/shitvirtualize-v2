@@ -1,0 +1,6 @@
+{
+  "name": "ShitVirtualize Bot Launcher",
+  "description": "Discord bot launcher, live console, command preview, and source archive browser for ShitVirtualize.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
